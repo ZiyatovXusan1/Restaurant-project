@@ -1,8 +1,11 @@
 import React from 'react'
+import { Container } from './Zakaz.Styled';
 
 function Zakaz() {
   return (
-    <div>Zakaz</div>
+        <Container>
+          <h1>Zakaz</h1>
+        </Container>
   )
 }
 

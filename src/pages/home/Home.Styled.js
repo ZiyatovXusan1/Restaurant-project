@@ -1,8 +1,8 @@
 import styled from "styled-components";
 
 import restoran from "../../assets/restoran.avif";
-import delivery from "../../assets/dastafka.webp";
-import booking from "../../assets/booking.webp";
+// import delivery from "../../assets/dastafka.webp";
+// import booking from "../../assets/booking.webp";
 
 export const Container = styled.section`
   width: 100%;

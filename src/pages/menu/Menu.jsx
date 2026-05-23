@@ -1,8 +1,11 @@
 import React from 'react'
+import { Container } from './Menu.Styled'
 
 function Menu() {
   return (
-    <div>Menu</div>
+    <Container>
+      <h1>Menu</h1>
+    </Container>
   )
 }
 
