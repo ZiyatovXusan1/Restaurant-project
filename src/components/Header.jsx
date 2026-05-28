@@ -1,5 +1,7 @@
 import React, { useState } from "react";
-import { NavLink, useNavigate } from "react-router-dom";
+
+// import { useNavigate } from "react-router-dom";
+
 import {
   Container,
   Wrapper,
@@ -9,16 +11,21 @@ import {
   StyledLink,
   Cart,
   MenuBtn,
+  CartWrapper,
+  CartCount,
 } from "./Header.Styled";
 
-function Header() {
+function Header({ cart, setIsCartOpen }) {
   const [open, setOpen] = useState(false);
-  const navigate = useNavigate()
+
+  // const navigate = useNavigate();
+
   return (
     <Container>
       <Wrapper>
         <Logo to="/">
           <Circle>R</Circle>
+
           <h1>Restoran</h1>
         </Logo>
 
@@ -33,7 +40,16 @@ function Header() {
 
           <StyledLink to="/menu">Menyu</StyledLink>
         </Nav>
-        <Cart onClick={() => navigate("/savat")}>🛒</Cart>
+
+        <CartWrapper>
+          <Cart onClick={() => setIsCartOpen(true)}>🛒</Cart>
+
+          {cart.length > 0 && (
+            <CartCount>
+              {cart.reduce((sum, item) => sum + item.qty, 0)}
+            </CartCount>
+          )}
+        </CartWrapper>
       </Wrapper>
     </Container>
   );

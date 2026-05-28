@@ -114,3 +114,36 @@ export const MenuBtn = styled.button`
     display: block;
   }
 `;
+export const CartWrapper = styled.div`
+  position: relative;
+
+  cursor: pointer;
+`;
+
+export const CartCount = styled.div`
+  position: absolute;
+
+  top: -8px;
+
+  right: -10px;
+
+  width: 22px;
+
+  height: 22px;
+
+  border-radius: 50%;
+
+  background: #ff5a00;
+
+  color: white;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 12px;
+
+  font-weight: 700;
+`;
