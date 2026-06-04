@@ -36,13 +36,13 @@ function Dastafka({ cart, setCart }) {
   const [activeCategory, setActiveCategory] = useState("Hammasi");
 
   useEffect(() => {
-    fetch("http://localhost:3001/foods")
+    fetch("/db.json")
       .then((res) => res.json())
-      .then((data) => setFoods(data));
+      .then((data) => setFoods(data.foods));
 
-    fetch("http://localhost:3001/categories")
+    fetch("/db.json")
       .then((res) => res.json())
-      .then((data) => setCategories(data));
+      .then((data) => setCategories(data.categories));
   }, []);
 
   const filteredFoods =
