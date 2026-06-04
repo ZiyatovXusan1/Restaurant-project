@@ -36,18 +36,15 @@ export const InfoCards = styled.div`
 
 export const InfoCard = styled.div`
   background: white;
-
   border: 1px solid #e5e7eb;
-
   border-radius: 18px;
-
   padding: 25px;
-
   display: flex;
-
   align-items: center;
-
   gap: 18px;
+  &:hover {
+    cursor: pointer;
+  }
 `;
 
 export const IconBox = styled.div`
@@ -66,6 +63,9 @@ export const IconBox = styled.div`
   align-items: center;
 
   font-size: 24px;
+    &:hover {
+    cursor: pointer;
+  }
 `;
 
 export const InfoTexts = styled.div`
@@ -126,6 +126,11 @@ export const FoodCard = styled.div`
   overflow: hidden;
 
   border: 1px solid #ececec;
+  transition: 0.5s;
+  &:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+  }
 
   @media (max-width: 768px) {
     width: 100%;

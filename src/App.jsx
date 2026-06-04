@@ -1,4 +1,6 @@
 import React, { useState } from "react";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 import Header from "./components/Header";
 import Savat from "./components/Savat";
@@ -18,7 +20,11 @@ function App() {
   return (
     <div>
       <Header cart={cart} setIsCartOpen={setIsCartOpen} />
-
+      <ToastContainer
+        position="top-right"
+        autoClose={3000}
+        theme="colored"
+      />
       <Savat
         cart={cart}
         setCart={setCart}
@@ -36,7 +42,7 @@ function App() {
 
         <Route path="/zakaz" element={<Zakaz />} />
 
-        <Route path="/menu" element={<Menu />} />
+        <Route path="/menu" element={<Menu cart={cart} setCart={setCart} />} />
       </Routes>
     </div>
   );
