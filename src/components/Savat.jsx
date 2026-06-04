@@ -15,7 +15,7 @@ import {
   ButtonDel,
   FormWrapper,
 } from "./Savat.Styled";
-import { Button, Input, Modal } from "antd";
+import { Input, Modal } from "antd";
 import { toast } from "react-toastify";
 
 function Savat({ cart, setCart, isCartOpen, setIsCartOpen }) {
