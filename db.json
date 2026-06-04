@@ -1,0 +1,150 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Hammasi"
+    },
+    {
+      "id": 2,
+      "name": "Burgerlar"
+    },
+    {
+      "id": 3,
+      "name": "Pizza"
+    },
+    {
+      "id": 4,
+      "name": "Sushi"
+    },
+    {
+      "id": 5,
+      "name": "Pasta"
+    },
+    {
+      "id": 6,
+      "name": "Salatlar"
+    },
+    {
+      "id": 7,
+      "name": "Go'sht"
+    },
+    {
+      "id": 8,
+      "name": "Desertlar"
+    }
+  ],
+  "foods": [
+    {
+      "id": 1,
+      "title": "Classic Burger",
+      "desc": "Shirin bulka, go'sht, pomidor, salat va maxsus sous",
+      "price": 45000,
+      "category": "Burgerlar",
+      "img": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+    },
+    {
+      "id": 2,
+      "title": "Margarita Pizza",
+      "desc": "Klassik italyan pizza, mozzarella va rayxon bilan",
+      "price": 65000,
+      "category": "Pizza",
+      "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591"
+    },
+    {
+      "id": 3,
+      "title": "Sushi Set",
+      "desc": "Yangi baliq, guruch va nori bilan tayyorlangan",
+      "price": 120000,
+      "category": "Sushi",
+      "img": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c"
+    },
+    {
+      "id": 4,
+      "title": "Pasta Carbonara",
+      "desc": "Italyan pastasi qaymoq va bekon bilan",
+      "price": 55000,
+      "category": "Pasta",
+      "img": "https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb"
+    },
+    {
+      "id": 5,
+      "title": "Caesar Salad",
+      "desc": "Tovuq, salat bargi va parmesan pishlog'i",
+      "price": 40000,
+      "category": "Salatlar",
+      "img": "https://images.unsplash.com/photo-1546793665-c74683f339c1"
+    },
+    {
+      "id": 6,
+      "title": "Steak Beef",
+      "desc": "Maxsus sous bilan pishirilgan mol go'shti",
+      "price": 150000,
+      "category": "Go'sht",
+      "img": "https://images.unsplash.com/photo-1544025162-d76694265947"
+    },
+    {
+      "id": 7,
+      "title": "Chocolate Cake",
+      "desc": "Shokoladli yumshoq desert",
+      "price": 35000,
+      "category": "Desertlar",
+      "img": "https://images.unsplash.com/photo-1578985545062-69928b1d9587"
+    },
+    {
+      "id": 8,
+      "title": "Classic Burger",
+      "desc": "Shirin bulka, go'sht, pomidor, salat va maxsus sous",
+      "price": 45000,
+      "category": "Burgerlar",
+      "img": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+    },
+    {
+      "id": 9,
+      "title": "Margarita Pizza",
+      "desc": "Klassik italyan pizza, mozzarella va rayxon bilan",
+      "price": 65000,
+      "category": "Pizza",
+      "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591"
+    },
+    {
+      "id": 10,
+      "title": "Sushi Set",
+      "desc": "Yangi baliq, guruch va nori bilan tayyorlangan",
+      "price": 120000,
+      "category": "Sushi",
+      "img": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c"
+    },
+    {
+      "id": 11,
+      "title": "Pasta Carbonara",
+      "desc": "Italyan pastasi qaymoq va bekon bilan",
+      "price": 55000,
+      "category": "Pasta",
+      "img": "https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb"
+    },
+    {
+      "id": 12,
+      "title": "Caesar Salad",
+      "desc": "Tovuq, salat bargi va parmesan pishlog'i",
+      "price": 40000,
+      "category": "Salatlar",
+      "img": "https://images.unsplash.com/photo-1546793665-c74683f339c1"
+    },
+    {
+      "id": 13,
+      "title": "Steak Beef",
+      "desc": "Maxsus sous bilan pishirilgan mol go'shti",
+      "price": 150000,
+      "category": "Go'sht",
+      "img": "https://images.unsplash.com/photo-1544025162-d76694265947"
+    },
+    {
+      "id": 14,
+      "title": "Chocolate Cake",
+      "desc": "Shokoladli yumshoq desert",
+      "price": 35000,
+      "category": "Desertlar",
+      "img": "https://images.unsplash.com/photo-1578985545062-69928b1d9587"
+    }
+  ]
+}
